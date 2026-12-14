@@ -1,5 +1,7 @@
 # 🚗 DriveEase – Online Car Rental System
 
+**Live demo:** [Try DriveEase](https://driveease-u1t2.onrender.com)
+
 DriveEase is a full-stack **MERN car rental platform** that allows users to browse cars, book rentals, and manage bookings, with an admin dashboard for car and booking management.
 
 ## ✨ Features
@@ -14,7 +16,7 @@ DriveEase is a full-stack **MERN car rental platform** that allows users to brow
 - Backend: Node.js, Express.js
 - Database: MongoDB
 - Authentication: JWT
-- Deployment-ready
+- Hosting: Render
 
 ## 📂 Project Structure
 client/ → Frontend  
